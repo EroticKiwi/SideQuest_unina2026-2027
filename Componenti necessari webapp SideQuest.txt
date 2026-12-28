@@ -1,0 +1,10 @@
+[FRONTEND]
+- 1 Component per pagina
+- 1 Router
+- Servizio RestBackendService che contiene tutti i metodi per inviare richieste al backend
+- Guards per il router SAP
+
+[BACKEND]
+- 1 Router per dominio
+- 1 Controller per router
+- 1 Modulo che si occupi delle sessioni

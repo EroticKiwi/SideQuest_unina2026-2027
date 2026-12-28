@@ -1,0 +1,10 @@
+ALCUNE NOTE SUL BACKEND SPARSE SENZA ORDINE:
+
+"app.use()" aggiunge middleware all'app di express.
+
+ROUTES & CONTROLLERS:
+Avremo routes e controllers.
+Le routes sono i moduli .js che risponderanno alle richieste dei client, i controller sono quelli che si occupano della logica 
+di interpretazione delle richieste e formulazione delle risposte.
+Le routes quindi contengono i vari end-point con i tipi di richiesta legati al loro dominio, i controller collegati verranno chiamati
+ed eseguiranno operazioni di logica.
